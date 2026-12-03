@@ -489,6 +489,15 @@ footer .footernav {
     min-height: 250px;
 }
 
+.project-video {
+    grid-column: 1 / -1;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    border-radius: 20px;
+}
+
 .project-grid-secondary {
     grid-template-columns: repeat(2, minmax(0, 1fr));
 }
